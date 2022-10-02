@@ -12,3 +12,5 @@
 - [Google Cloud Functionsで、GitHubのprivateリポジトリにある自作ライブラリを使う方法 - Qiita -](https://qiita.com/niccari/items/0192f3b2807baa3e0641)
 - [Cloud Functions のロケーション  | Google Cloud Function ドキュメント](https://cloud.google.com/functions/docs/locations?_ga=2.147811895.-1464363928.1664204200)
 - [【GCP】Cloud Functionsを定期実行したい](https://amateur-engineer-blog.com/cloud-functions-periodic-execution/#toc2)
+
+- [Pub/Sub を使用して Cloud ファンクションをトリガーする | Google Cloud Scheduler ドキュメント](https://cloud.google.com/scheduler/docs/tut-pub-sub?hl=ja)
