@@ -3,6 +3,7 @@
 ### 開発環境設定
 - [Cloud SDK のインストール | Google Cloud](https://cloud.google.com/sdk/docs/install?hl=ja#deb)
 - [Python 開発環境の設定 | Google Cloud](https://cloud.google.com/python/docs/setup?hl=ja#linux)
+- [クイックスタート: Google Cloud CLI を使用して Cloud Functions（第 2 世代）の関数を作成してデプロイする | Google Cloud](https://cloud.google.com/functions/docs/create-deploy-gcloud?hl=ja)
 
 ### Google Cloud Function
 - [HTTP のチュートリアル（第 2 世代） | Google Cloud Function ドキュメント](https://cloud.google.com/functions/docs/tutorials/http)
